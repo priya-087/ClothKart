@@ -1,0 +1,15 @@
+
+User-agent: *
+
+Allow: /
+
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /cart
+Disallow: /login
+Disallow: /orders
+Disallow: /place-order
+Disallow: /payment-success
+Disallow: /my-coupons
+
+Sitemap: https://cloth-kart-beta.vercel.app/sitemap.xml
